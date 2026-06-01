@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Happy Birthday webpage for Ankur with animated floating photos and a customizable wish message." />
+    <title>Happy Birthday Ankur</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="scene system-closed" id="scene">
+        <div class="starfield"></div>
+        <div class="starfield starfield--soft"></div>
+
+        <div class="birthday-banner">
+            <span class="banner-text">Happy Birthday, Ankur!</span>
+            <span class="banner-subtext">Your special day is here — celebrate with joy, laughter, and beautiful
+                memories.</span>
+        </div>
+
+        <div class="wish-card">
+            <button class="close-button" id="closeButton" type="button" aria-label="Close">×</button>
+            <p class="wish-intro">Use this template for a custom birthday message. Update the text below to personalize
+                the wish for GitHub deployment.</p>
+            <button class="open-button" id="openButton" type="button">Open</button>
+            <h2 class="wish-title">"May your year ahead be as bright and inspiring as you are."</h2>
+            <p class="wish-copy">Wishing you success, happiness, and many unforgettable moments. Keep smiling and enjoy
+                every moment of your day.</p>
+            <p class="wish-quote">A birthday wish is the sweetest gift — may it bring you everything you dream of.</p>
+            <p class="quote-author">— From your friends</p>
+        </div>
+
+        <div class="glow-planes" aria-hidden="true">
+            <span class="plane plane--one"></span>
+            <span class="plane plane--two"></span>
+            <span class="plane plane--three"></span>
+        </div>
+
+        <div class="orbitals" aria-hidden="true">
+            <span class="orb orb--one"></span>
+            <span class="orb orb--two"></span>
+            <span class="orb orb--three"></span>
+            <span class="orb orb--four"></span>
+            <span class="orb orb--five"></span>
+        </div>
+
+        <div class="ribbons" aria-hidden="true">
+            <span class="ribbon ribbon--one"></span>
+            <span class="ribbon ribbon--two"></span>
+            <span class="ribbon ribbon--three"></span>
+        </div>
+
+        <div class="flow-lines" aria-hidden="true">
+            <span class="flow-line flow-line--one"></span>
+            <span class="flow-line flow-line--two"></span>
+            <span class="flow-line flow-line--three"></span>
+            <span class="flow-line flow-line--four"></span>
+        </div>
+
+        <div class="particle-system" id="particleSystem"></div>
+
+        <!-- Main Display Picture -->
+        <div class="main-dp-container">
+            <img src="picture/ankur_main.png" alt="Main Profile Picture" class="main-dp">
+        </div>
+
+        <!-- Floating Atom Images -->
+        <img src="picture/ankur2.png" alt="Photo 1" class="floating-image" id="atom-1">
+        <img src="picture/ankur3.png" alt="Photo 2" class="floating-image" id="atom-2">
+        <img src="picture/ankur4.png" alt="Photo 3" class="floating-image" id="atom-3">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
